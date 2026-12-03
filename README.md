@@ -1,271 +1,225 @@
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=220&section=header&text=TheShivaji&fontSize=75&fontAlignY=38&desc=Backend%20%7C%20Full%20Stack%20%7C%20AI%20Engineering&descAlignY=60&fontColor=ffffff&descColor=a78bfa" alt="Header"/>
-
-### Backend-focused Full Stack Developer | AI Engineering
-
-Building applications, exploring distributed systems, and understanding how things work under the hood.
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shivaji-jagdale-48817330b/)
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:shivajijagdale2005@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/TheShivaji)
-
-![Profile Views](https://komarev.com/ghpvc/?username=TheShivaji&color=7c3aed&style=flat-square&label=PROFILE+VIEWS)
-
-</div>
-
----
-
-## 👨‍💻 About Me
-
-```typescript
-const shivaji = {
-  role: "Backend-focused Full Stack Developer",
-  education: "Final Year B.Tech CSE",
-  graduation: 2027,
-  location: "Maharashtra, India",
-
-  interests: [
-    "Backend Engineering",
-    "Distributed Systems",
-    "AI Engineering",
-    "Cloud Computing"
-  ],
-
-  currentlyLearning: [
-    "Production-grade Microservices",
-    "Redis and Kafka",
-    "Software Testing",
-    "Production AI Systems"
-  ],
-
-  openTo: [
-    "Software Engineering Internships",
-    "Backend Developer Roles",
-    "Full Stack Developer Roles",
-    "Open Source Collaboration"
-  ],
-
-  philosophy: "Understand the system, not just the syntax."
-};
-```
-
-- 🎓 Final-year Computer Science and Engineering student.
-- 💻 Building full-stack applications using React, Next.js, Node.js and TypeScript.
-- ⚙️ Exploring microservices, gRPC and distributed system architecture.
-- 🧠 Building LLM-powered applications using RAG, tool calling and AI agents.
-- ☁️ AWS Certified Cloud Practitioner and AWS Certified AI Practitioner.
-- 🌱 Improving my understanding of operating systems, networking and system design.
-- 🚀 Interested in building useful, reliable and maintainable software.
-
----
-
-## 🛠️ Technical Skills
-
-### Languages
-
-![Languages](https://skillicons.dev/icons?i=js,ts,python&theme=dark)
-
-### Frontend Development
-
-![Frontend](https://skillicons.dev/icons?i=react,nextjs,redux,tailwind,html,css&theme=dark)
-
-### Backend Development
-
-![Backend](https://skillicons.dev/icons?i=nodejs,express&theme=dark)
-
-![REST API](https://img.shields.io/badge/REST_API-181717?style=for-the-badge)
-![gRPC](https://img.shields.io/badge/gRPC-244C5A?style=for-the-badge)
-![Microservices](https://img.shields.io/badge/Microservices-7C3AED?style=for-the-badge)
-![JWT](https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white)
-
-### Databases & ORM
-
-![Databases](https://skillicons.dev/icons?i=postgres,mongodb,prisma&theme=dark)
-
-### Cloud, DevOps & Tools
-
-![Tools](https://skillicons.dev/icons?i=aws,docker,linux,git,github,postman,vscode&theme=dark)
-
-### AI Engineering
-
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge)
-![LangGraph](https://img.shields.io/badge/LangGraph-6D28D9?style=for-the-badge)
-![Gemini](https://img.shields.io/badge/Gemini-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white)
-![Ollama](https://img.shields.io/badge/Ollama-000000?style=for-the-badge)
-![RAG](https://img.shields.io/badge/RAG-7C3AED?style=for-the-badge)
-![AI Agents](https://img.shields.io/badge/AI_Agents-0891B2?style=for-the-badge)
-![Tool Calling](https://img.shields.io/badge/Tool_Calling-059669?style=for-the-badge)
-
-### Currently Learning & Exploring
-
-![Learning](https://skillicons.dev/icons?i=redis,kafka,kubernetes,jest&theme=dark)
-
----
-
-## 🚀 Featured Projects
-
-### 🎧 EchoBeats — Music Streaming Platform
-
-[View Repository](https://github.com/TheShivaji/EchoBeats)
-
-A music streaming platform focused on full-stack development and microservices architecture.
-
-- Authentication and user management
-- Playlist and album management
-- Inter-service communication using gRPC
-- Exploring reliability and distributed system patterns
-
-**Status:** Active development
-
----
-
-### 🌋 DevArena — Coding Platform
-
-[View Repository](https://github.com/TheShivaji/DevArena)
-
-An algorithmic coding platform built around online code execution and automated solution verification.
-
-- Online code execution using Judge0
-- Role-based access control
-- PostgreSQL and Prisma integration
-- Developer-focused user experience
-
-**Stack:** Next.js, TypeScript, PostgreSQL, Prisma, Judge0
-
-**Status:** Active development
-
----
-
-### 🔐 Advanced Authentication System
-
-[View Repository](https://github.com/TheShivaji/advanced-auth-system)
-
-A hands-on project focused on understanding secure authentication and authorization.
-
-- JWT-based authentication
-- Access and refresh token flow
-- HTTP-only cookies
-- OTP verification
-- Exploring Redis-based token revocation, RBAC and 2FA
-
-**Stack:** MERN, JWT, HTTP-only Cookies
-
----
-
-### 🔍 DevPlexity AI
-
-[View Repository](https://github.com/TheShivaji/devplexity-ai)
-
-A Perplexity-inspired AI application exploring intelligent search, LLM integration and AI-powered learning experiences.
-
-- Tool calling
-- AI-powered conversations
-- Web search integration
-- Exploring advanced RAG and evaluation
-
-**Stack:** MERN, LLMs, AI Engineering
-
----
-
-### 🧠 AI Code Reviewer
-
-[View Repository](https://github.com/TheShivaji/ai-code-reviewer)
-
-A multi-agent code review system that explores specialized AI agents for automated code analysis and structured feedback.
-
-**Stack:** Node.js, LangGraph, Gemini
-
----
-
-### 📄 Night PDF
-
-[View Repository](https://github.com/TheShivaji/night-pdf) |
-[Website](https://pdf.theshivaji.in)
-
-A web-based PDF utility focused on simplifying everyday document-related tasks.
-
----
-
-## 🏅 Certifications
-
-<div align="center">
-
-![AWS CCP](https://img.shields.io/badge/AWS-Certified_Cloud_Practitioner-FF9900?style=for-the-badge)
-
-![AWS AI](https://img.shields.io/badge/AWS-Certified_AI_Practitioner-232F3E?style=for-the-badge)
-
-</div>
-
-- AWS Certified Cloud Practitioner
-- AWS Certified AI Practitioner
-
-**Currently preparing for:** AWS Solutions Architect – Associate
-
----
-
-## 📚 Current Learning Roadmap
-
-| Area | Focus |
-|---|---|
-| Backend Engineering | Authentication, caching, testing and API design |
-| Microservices | gRPC, Kafka, event-driven architecture |
-| System Reliability | Idempotency, retries, backoff, circuit breakers |
-| AI Engineering | Production RAG, agents and LLM evaluation |
-| Cloud & DevOps | AWS, Docker, Kubernetes and Linux |
-| Computer Science | Operating systems, networking and DSA |
-
----
-
-## 📊 GitHub Activity
-
-<div align="center">
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:09090b,50:312e81,100:09090b&height=240&section=header&text=TheShivaji&fontSize=85&fontAlign=50&animation=fadeIn&fontAlignY=38&desc=Backend%20Engineering%20%E2%80%A2%20Full%20Stack%20%E2%80%A2%20Applied%20AI&descAlign=50&descAlignY=60&fontColor=ffffff&descColor=a78bfa" alt="Header" />
 
 <a href="https://github.com/TheShivaji">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=TheShivaji&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&include_all_commits=true" alt="GitHub Stats"/>
-</a>
-
-<a href="https://github.com/TheShivaji?tab=repositories">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=TheShivaji&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="Top Languages"/>
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=3500&pause=1500&color=A78BFA&center=true&vCenter=true&width=650&lines=Building+systems.+Not+just+applications.;Exploring+distributed+systems+and+applied+AI.;Understand.+Build.+Break.+Improve." alt="Typing SVG" />
 </a>
 
 <br/>
 
-<a href="https://github.com/TheShivaji">
-  <img width="70%" src="https://streak-stats.demolab.com/?user=TheShivaji&theme=tokyonight&hide_border=true&background=0D1117" alt="GitHub Streak"/>
-</a>
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-18181B?style=for-the-badge&logo=linkedin&logoColor=A78BFA)](https://www.linkedin.com/in/shivaji-jagdale-48817330b/)
+[![Email](https://img.shields.io/badge/EMAIL-18181B?style=for-the-badge&logo=gmail&logoColor=A78BFA)](mailto:shivajijagdale2005@gmail.com)
+[![GitHub](https://img.shields.io/badge/GITHUB-18181B?style=for-the-badge&logo=github&logoColor=A78BFA)](https://github.com/TheShivaji)
+
+<img src="https://komarev.com/ghpvc/?username=TheShivaji&color=7c3aed&style=flat-square&label=PROFILE+VIEWS" alt="Profile Views" />
+
+![Status](https://img.shields.io/badge/STATUS-OPEN_TO_WORK-18181B?style=flat-square&labelColor=18181B&color=166534)
+![Location](https://img.shields.io/badge/BASED_IN-INDIA-18181B?style=flat-square&labelColor=18181B&color=312E81)
 
 </div>
 
 ---
 
-## 📈 Contribution Graph
+## 01 / About Me
+
+```ts
+const shivaji = {
+  role: "Backend-focused Full Stack Developer",
+  education: "B.Tech CSE — Final Year",
+  graduation: 2027,
+
+  building: [
+    "EchoBeats",
+    "DevArena",
+    "DevPlexity AI",
+    "Night PDF"
+  ],
+
+  stack: {
+    frontend: ["React", "Next.js", "TypeScript"],
+    backend: ["Node.js", "Express", "gRPC"],
+    database: ["PostgreSQL", "MongoDB", "Prisma"],
+    ai: ["LangChain", "LangGraph", "LLMs", "Agents"],
+    infrastructure: ["AWS", "Docker", "Linux"]
+  },
+
+  learning: [
+    "Distributed Systems",
+    "Production AI Engineering",
+    "Redis & Kafka",
+    "System Design & Testing"
+  ],
+
+  certifications: [
+    "AWS Certified Cloud Practitioner",
+    "AWS Certified AI Practitioner"
+  ],
+
+  openTo: ["Internships", "Entry-level Roles", "Collabs"],
+
+  philosophy: "Understand what happens under the hood."
+};
+```
+
+> I enjoy building useful applications and understanding the engineering behind them — from a single API request to distributed systems and intelligent agents.
+
+---
+
+## 02 / Featured Projects
+
+| PROJECT | TECHNOLOGY | DESCRIPTION |
+|:---|:---|:---|
+| **[🎧 EchoBeats](https://github.com/TheShivaji/EchoBeats)** | `React` `Node.js` `gRPC` `PostgreSQL` `Prisma` | Music streaming platform exploring microservices, inter-service communication, authentication and distributed system patterns. |
+| **[🌋 DevArena](https://github.com/TheShivaji/DevArena)** | `Next.js` `TypeScript` `PostgreSQL` `Judge0` | Algorithmic coding platform with online code execution, RBAC and automated solution verification. |
+| **[🔍 DevPlexity AI](https://github.com/TheShivaji/devplexity-ai)** | `MERN` `LLMs` `Tool Calling` | Perplexity-inspired AI search and chat platform. Exploring advanced RAG and intelligent learning experiences. |
+| **[🔐 Advanced Auth](https://github.com/TheShivaji/advanced-auth-system)** | `Node.js` `MongoDB` `JWT` | Authentication system with OTP verification, HTTP-only cookies and refresh token flow. |
+| **[🧠 AI Code Reviewer](https://github.com/TheShivaji/ai-code-reviewer)** | `Node.js` `LangGraph` `Gemini` | Multi-agent code review system with specialized agents for code analysis and structured feedback. |
+| **[📄 Night PDF](https://github.com/TheShivaji/night-pdf)** | `Web Development` `PDF Processing` | Everyday PDF utilities with a dark-first experience. [Website](https://pdf.theshivaji.in) |
+| **[🤝 Multi-Agent Debate](https://github.com/TheShivaji/multi-agent-debate-ai)** | `Python` `Ollama` `LLMs` | Multi-agent AI system where language models debate different perspectives and a judge evaluates their responses. |
+
+<div align="right">
+
+[![Repositories](https://img.shields.io/badge/EXPLORE_ALL_PROJECTS_%E2%86%97-18181B?style=for-the-badge&logo=github&logoColor=A78BFA)](https://github.com/TheShivaji?tab=repositories)
+
+</div>
+
+---
+
+## 03 / Tech Stack
 
 <div align="center">
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=TheShivaji&bg_color=0D1117&color=a78bfa&line=7c3aed&point=ffffff&hide_border=true" alt="Contribution Graph"/>
+<sub><b>LANGUAGES · FRONTEND · BACKEND · DATABASES · INFRASTRUCTURE</b></sub>
+
+<br/><br/>
+
+<img src="https://skillicons.dev/icons?i=js,ts,python,html,css,react,nextjs,redux,tailwind,nodejs,express,postgres,mongodb,prisma,aws,docker,linux,git,github,postman,vscode&perline=7&theme=dark" alt="Technical Skills" />
+
+<br/><br/>
+
+<sub><b>BACKEND & DISTRIBUTED SYSTEMS</b></sub>
+
+<br/><br/>
+
+![REST API](https://img.shields.io/badge/REST_API-18181B?style=for-the-badge)
+![gRPC](https://img.shields.io/badge/gRPC-18181B?style=for-the-badge&logoColor=A78BFA)
+![Microservices](https://img.shields.io/badge/MICROSERVICES-18181B?style=for-the-badge)
+![JWT](https://img.shields.io/badge/JWT-18181B?style=for-the-badge&logo=jsonwebtokens&logoColor=A78BFA)
+
+<br/>
+
+<sub><b>AI ENGINEERING</b></sub>
+
+<br/><br/>
+
+![LangChain](https://img.shields.io/badge/LANGCHAIN-18181B?style=for-the-badge&logo=langchain&logoColor=A78BFA)
+![LangGraph](https://img.shields.io/badge/LANGGRAPH-18181B?style=for-the-badge&logo=langgraph&logoColor=A78BFA)
+![Gemini](https://img.shields.io/badge/GEMINI-18181B?style=for-the-badge&logo=googlegemini&logoColor=A78BFA)
+![Ollama](https://img.shields.io/badge/OLLAMA-18181B?style=for-the-badge&logo=ollama&logoColor=A78BFA)
+
+![RAG](https://img.shields.io/badge/RAG-18181B?style=for-the-badge)
+![Agents](https://img.shields.io/badge/AI_AGENTS-18181B?style=for-the-badge)
+![Tool Calling](https://img.shields.io/badge/TOOL_CALLING-18181B?style=for-the-badge)
+![Mistral](https://img.shields.io/badge/MISTRAL-18181B?style=for-the-badge&logo=mistralai&logoColor=A78BFA)
+
+<br/>
+
+<sub><b>CURRENTLY EXPLORING</b></sub>
+
+<br/><br/>
+
+<img src="https://skillicons.dev/icons?i=redis,kafka,kubernetes,jest&theme=dark" alt="Currently Learning" />
+
+<br/><br/>
+
+<sub><b>AWS CERTIFICATIONS</b></sub>
+
+<br/><br/>
+
+![AWS CCP](https://img.shields.io/badge/AWS-CLOUD_PRACTITIONER-312E81?style=for-the-badge&labelColor=18181B)
+![AWS AIF](https://img.shields.io/badge/AWS-AI_PRACTITIONER-312E81?style=for-the-badge&labelColor=18181B)
 
 </div>
 
 ---
 
-## 🤝 Let's Connect
-
-I am currently looking for software engineering internships and entry-level backend or full-stack development opportunities.
-
-I enjoy building useful applications, solving engineering problems, and learning how software systems work beyond the framework level.
+## 04 / GitHub Stats
 
 <div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/Connect_on_LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shivaji-jagdale-48817330b/)
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=TheShivaji&show_icons=true&hide_border=true&bg_color=09090B&title_color=A78BFA&icon_color=8B5CF6&text_color=D4D4D8&ring_color=8B5CF6&include_all_commits=true&rank_icon=github" alt="GitHub Stats" />
 
-[![Email](https://img.shields.io/badge/Contact_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:shivajijagdale2005@gmail.com)
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=TheShivaji&layout=compact&hide_border=true&bg_color=09090B&title_color=A78BFA&text_color=D4D4D8&langs_count=8" alt="Top Languages" />
+
+</div>
+
+<br/>
+
+<div align="center">
+
+<img width="75%" src="https://streak-stats.demolab.com?user=TheShivaji&hide_border=true&background=09090B&stroke=27272A&ring=8B5CF6&fire=A78BFA&currStreakNum=FFFFFF&sideNums=D4D4D8&currStreakLabel=A78BFA&sideLabels=A1A1AA&dates=71717A" alt="GitHub Streak" />
+
+</div>
 
 ---
 
-**Build. Break. Understand. Improve.**
+## 05 / Contribution Graph
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:24243e,50:302b63,100:0f0c29&height=120&section=footer" alt="Footer"/>
+<div align="center">
+
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=TheShivaji&bg_color=09090B&color=A78BFA&line=8B5CF6&point=FFFFFF&area=true&area_color=312E81&hide_border=true&custom_title=Contribution%20Activity" alt="Contribution Graph" />
 
 </div>
+
+---
+
+## 06 / Contribution Snake
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/TheShivaji/TheShivaji/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/TheShivaji/TheShivaji/output/github-snake.svg" />
+  <img width="100%" alt="Contribution Snake" src="https://raw.githubusercontent.com/TheShivaji/TheShivaji/output/github-snake-dark.svg" />
+</picture>
+
+</div>
+
+---
+
+## 07 / Currently
+
+- 🎧 **EchoBeats** — Microservices, gRPC and system reliability.
+- 🔍 **DevPlexity AI** — Exploring advanced RAG and AI evaluation.
+- 🔐 **Advanced Auth** — Exploring token revocation, Redis, RBAC and 2FA.
+- 🐍 **Python** — Strengthening fundamentals for AI engineering.
+- 🧠 **AI Engineering** — Completed core and agentic learning tracks; exploring production AI.
+- ☁️ **AWS** — Preparing for Solutions Architect Associate.
+- 📚 **Computer Science** — DSA, operating systems, networking and system design.
+- 📱 **React Native** — Exploring cross-platform mobile development.
+- 📣 **Building in public** — [Follow my journey on LinkedIn](https://www.linkedin.com/in/shivaji-jagdale-48817330b/).
+
+---
+
+<div align="center">
+
+<sub>THE PHILOSOPHY</sub>
+
+<br/>
+
+### Build. Break. Understand. Improve.
+
+<i>"Ek baar jo maine commit kar diya, toh main khud ki bhi nahi sunta."</i>
+
+<sub>— TheShivaji</sub>
+
+<br/><br/>
+
+![Made With Curiosity](https://img.shields.io/badge/BUILT_WITH-CURIOSITY-18181B?style=flat-square&labelColor=312E81)
+![Learning](https://img.shields.io/badge/ALWAYS-LEARNING-18181B?style=flat-square&labelColor=312E81)
+
+</div>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:09090b,50:312e81,100:09090b&height=120&section=footer" alt="Footer" />
